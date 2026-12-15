@@ -14,7 +14,8 @@
     "fast-shuffle": "^6.2.1",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
-    "react-modal": "^3.16.3"
+    "react-modal": "^3.16.3",
+    "react-router": "^8.5.4"
   },
   "devDependencies": {
     "@babel/core": "^7.29.7",

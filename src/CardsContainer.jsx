@@ -4,7 +4,6 @@ import { shuffle } from "fast-shuffle";
 import data from "./assets/questions.json";
 import { ReusableModal } from "./ReusableModal";
 import { updateClasses } from "./helperFunctions/handlers";
-import { FooterContainer } from "./FooterContainer";
 import { fetchQuestionsAndQuestionSetByDate } from "./helperFunctions/fetches";
 
 export const CardsContainer = () => {
@@ -13,6 +12,7 @@ export const CardsContainer = () => {
   const [questionSet, setQuestionSet] = useState(data[12].questionSet);
   const [description, setDescription] = useState("Loading game....");
   const [title, setTitle] = useState("Loading Title..");
+  const [allQuestionSets, setAllQuestionSets] = useState(null);
 
   const handleClick = (e) => {
     if (submittedAnswers.current.length <= 1) {
@@ -87,7 +87,6 @@ export const CardsContainer = () => {
       <ReusableModal text={description} title={title} />
       <main className="cardsWrapper">{combinedCards}</main>
       <h2 className="attemptsDisplay">Attempts:{attempts}</h2>
-      <FooterContainer />
     </>
   );
 };

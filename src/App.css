@@ -3,12 +3,19 @@ html {
   text-size-adjust: 100%;
 }
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
+  margin: 0;
   color: blue;
 }
 
 .mainHeader {
-  width: 100vw;
+  width: 100%;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -20,7 +27,6 @@ body {
   width: 100%;
   display: block;
 }
-
 .headerText {
   font-family: "Audiowide", sans-serif;
   font-weight: 400;
@@ -278,4 +284,103 @@ body {
     height: 8vh;
     width: 8vh;
   }
+}
+.homepageWrapper {
+  border: 1px solid green;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.archiveWrapper {
+  padding-bottom: 4rem;
+}
+.archiveText {
+  width: 100%;
+  display: flex;
+  text-align: center;
+}
+
+.linkGroup {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn {
+  width: 8vw;
+  height: 8vw;
+  margin: 2vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  border-radius: 20px;
+  text-decoration: none;
+  border: 2px black solid;
+  text-align: center;
+}
+
+.today {
+  background-image: linear-gradient(to right, #4349e9 0%, #26a9dd 100%);
+  color: white;
+}
+
+.older {
+  background-image: linear-gradient(to right, #e94351 0%, #f9387c 100%);
+  color: black;
+}
+
+.btn:hover {
+  background-image: linear-gradient(to right, #20e160 0%, #3fdd20 100%);
+}
+
+.btn:focus-visible {
+  outline: 2px solid #1d4ed8;
+  outline-offset: 2px;
+}
+
+.linkList {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.linkBtn {
+  background-image: linear-gradient(
+    to right,
+    #4349e9,
+    #26a9dd,
+    #20e160,
+    #3fdd20
+  );
+  background-size: 300% 100%;
+  background-position: 0% 0;
+  transition: background-position 0.3s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  text-decoration: none;
+  border: 2px black solid;
+  width: 15rem;
+  height: 3rem;
+  margin: 0.2rem;
+  color: white;
+}
+.linkBtn:hover {
+  background-image: linear-gradient(to right, #20e160 0%, #3fdd20 100%);
+  color: #111;
+  background-position: 100% 0;
+}
+
+.linkBtn:focus-visible {
+  outline: 2px solid #d81d33;
+  outline-offset: 2px;
 }
