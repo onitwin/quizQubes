@@ -1,10 +1,12 @@
 import { useState, useRef, useEffect } from "react";
+import { TitleBar } from "./TitleBar";
 import { Card } from "./Card";
 import { shuffle } from "fast-shuffle";
 import data from "./assets/questions.json";
 import { ReusableModal } from "./ReusableModal";
 import { updateClasses } from "./helperFunctions/handlers";
 import { fetchQuestionsAndQuestionSetByDate } from "./helperFunctions/fetches";
+import { useParams } from "react-router";
 
 export const CardsContainer = () => {
   const submittedAnswers = useRef([]);
@@ -13,6 +15,9 @@ export const CardsContainer = () => {
   const [description, setDescription] = useState("Loading game....");
   const [title, setTitle] = useState("Loading Title..");
   const [allQuestionSets, setAllQuestionSets] = useState(null);
+  const { date } = useParams();
+
+  console.log("DO I HAVE PARAMS?:", date);
 
   const handleClick = (e) => {
     if (submittedAnswers.current.length <= 1) {
@@ -85,6 +90,7 @@ export const CardsContainer = () => {
   return (
     <>
       <ReusableModal text={description} title={title} />
+      <TitleBar />
       <main className="cardsWrapper">{combinedCards}</main>
       <h2 className="attemptsDisplay">Attempts:{attempts}</h2>
     </>

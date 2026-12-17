@@ -5,11 +5,16 @@ import { fetchAllQuestionSets } from "./helperFunctions/fetches";
 
 export const Archive = () => {
   const [allQuestionSets, setAllQuestionSets] = useState(null);
+  const todayDate = Date.now();
 
   useEffect(() => {
     (async () => {
       const result = await fetchAllQuestionSets();
-      setAllQuestionSets(result);
+      const filteredResult = result.filter(
+        (q) => q.publicationDate <= todayDate,
+      );
+      console.log("FILTERED: ", filteredResult);
+      setAllQuestionSets(filteredResult);
     })();
   }, []);
 

@@ -1,10 +1,12 @@
 export const ButtonRow = () => {
   return (
     <div className="linkGroup">
-      <a className="btn today" href="https://quizqubes.netlify.app/quiz">
+      <a className="btn today" href="http://localhost:5173/quiz">
         Todays Quiz
       </a>
-      <a className="btn older">Previous Quizzes</a>
+      <a className="btn older" href="http://localhost:5173/archive">
+        Previous Quizzes
+      </a>
     </div>
   );
 };
