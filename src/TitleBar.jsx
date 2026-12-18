@@ -3,7 +3,7 @@ export const TitleBar = () => {
   return (
     <header className="mainHeader">
       <h1 className="headerText">
-        <a href="http://localhost:5173">QuizQubes 🧊</a>
+        <a href="https://quizqubes.netlify.app">QuizQubes 🧊</a>
       </h1>
     </header>
   );
