@@ -17,8 +17,6 @@ export const CardsContainer = () => {
   const [allQuestionSets, setAllQuestionSets] = useState(null);
   const { date } = useParams();
 
-  console.log("DO I HAVE PARAMS?:", date);
-
   const handleClick = (e) => {
     if (submittedAnswers.current.length <= 1) {
       updateClasses(e, "flipped");
@@ -49,7 +47,7 @@ export const CardsContainer = () => {
   };
 
   useEffect(() => {
-    const unixDate = Date.now(); // fine here, effects aren't part of render
+    const unixDate = date ? date : Date.now();
     (async () => {
       const result = await fetchQuestionsAndQuestionSetByDate(unixDate);
       setTitle(result.title);
