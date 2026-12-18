@@ -42,7 +42,6 @@ body {
     #ff00c8 75%,
     #ff1493 100%
   );
-  text-decoration: none;
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -397,4 +396,12 @@ h1 a:focus-visible {
 .linkBtn:focus-visible {
   outline: 2px solid #d81d33;
   outline-offset: 2px;
+}
+
+@media (width < 701px) {
+  .btn {
+    width: 30vw;
+    height: 30vw;
+    margin: 2vh;
+  }
 }
