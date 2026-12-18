@@ -42,6 +42,7 @@ body {
     #ff00c8 75%,
     #ff1493 100%
   );
+  text-decoration: none;
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
